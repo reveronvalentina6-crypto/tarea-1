@@ -1,9 +1,6 @@
-# tarea-1
-### ¡Gracias por leer mi taller! 💗
 
-Puedes visitar mi perfil de GitHub aquí: [Mi perfil de GitHub](https://github.com/zamara1tamayo)
 
-**Fecha de creación:** 18/08/2026
+
 
 
 
